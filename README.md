@@ -1,22 +1,44 @@
 # Hi, I'm Hassam 👋
 
-WordPress developer and Flutter app builder from **Faisalabad, Pakistan**, currently working at **dtek**.
+**Founder of dtek** · Full-stack developer from **Faisalabad, Pakistan**
+
+I build websites, web apps, e-commerce stores, mobile apps and AI agents for clients — from first design to deployment.
 
 ### What I do
-- 🌐 **WordPress** — custom websites, themes and plugin customisation
+- ⚡ **Web apps** — Next.js, React, TypeScript, Prisma, Payload CMS
+- 🛒 **E-commerce** — headless stores with Medusa, WordPress/WooCommerce, Stripe payments
+- 🤖 **AI agents & automation** — Claude Code plugins, skills and multi-agent workflows
+- 🌐 **WordPress** — custom themes and sites
 - 📱 **Flutter** — cross-platform Android apps
-- 🤝 Getting into **open source**: contributing fixes and docs to WordPress and Flutter projects
+- ☁️ **Deployment** — Cloudflare Workers, Hetzner/VPS, Docker
+
+### 🚀 2026 projects
+| Project | What it is | Stack |
+|---|---|---|
+| **Aklilu Studio AI agents** | 21 AI agents that run a YouTube channel's workflow, packaged as a Claude Code plugin marketplace, plus a Tigrinya video-editor skill | Python, Claude Code |
+| **aklilu.co rebuild** | Full website rebuild with SEO and performance fixes | Next.js, Payload CMS, Cloudflare |
+| **Everest Academy Centre** | School website and student portal | Next.js, TypeScript, Prisma |
+| **Dr Taniya Habib** | Medical clinic website with service pages | Next.js, TypeScript |
+| **Prime Jewels** | Custom jewellery store: gift finder, wishlist, back-in-stock alerts, reviews | Medusa, Next.js, Cloudflare, Hetzner |
+| **Averroes Development Centre** | Website rebuild with Stripe payments | WordPress, Stripe |
+| **Eurostair** | Company website rebuild | Cloudflare Workers |
+| **Apex Academy** | Academy web platform | PHP |
 
 ### Tech I work with
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 
 ### Currently
-- 🔭 Building client websites and Android apps
+- 🏢 Running **dtek** and taking on client projects
 - 🌱 Contributing to open-source WordPress and Flutter projects
-- 💬 Open to collaborating on WordPress or Flutter work
+- 💬 Open to new projects and collaborations
