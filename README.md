@@ -15,12 +15,13 @@ I build websites, web apps, e-commerce stores, mobile apps and AI agents for cli
 ### 🚀 2026 projects
 | Project | What it is | Stack |
 |---|---|---|
-| **Aklilu Studio AI agents** | 21 AI agents that run a YouTube channel's workflow, packaged as a Claude Code plugin marketplace, plus a Tigrinya video-editor skill | Python, Claude Code |
+| **[Aklilu Studio AI agents](https://github.com/hassamali08-teach/youtube-ai-agents)** | 21 AI agents that run a YouTube channel's workflow, packaged as a Claude Code plugin marketplace, plus a [Tigrinya video-editor skill](https://github.com/hassamali08-teach/tigrinya-video-editor) | Python, Claude Code |
 | **aklilu.co rebuild** | Full website rebuild with SEO and performance fixes | Next.js, Payload CMS, Cloudflare |
-| **Everest Academy Centre** | School website and student portal | Next.js, TypeScript, Prisma |
-| **Dr Taniya Habib** | Medical clinic website with service pages | Next.js, TypeScript |
+| **[Everest Academy Centre](https://github.com/hassamali08-teach/everestacademycentre)** | School website and student portal | Next.js, TypeScript, Prisma |
+| **[Dr Taniya Habib](https://github.com/hassamali08-teach/drtaniyahabib-website)** | Medical clinic website with patient accounts, appointments and payments | Next.js, TypeScript |
 | **Prime Jewels** | Custom jewellery store: gift finder, wishlist, back-in-stock alerts, reviews | Medusa, Next.js, Cloudflare, Hetzner |
 | **Averroes Development Centre** | Website rebuild with Stripe payments | WordPress, Stripe |
+| **SCF Academy** | Online course academy: SCORM courses, quizzes, certificates and Stripe checkout | LearnWorlds, Stripe |
 | **Eurostair** | Company website rebuild | Cloudflare Workers |
 | **Apex Academy** | Academy web platform | PHP |
 
